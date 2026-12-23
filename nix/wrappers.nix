@@ -23,10 +23,6 @@
       url = "github:ivov/lisette";
       flake = false;
     };
-    "plugins-refer-nvim" = {
-      url = "github:juniorsundar/refer.nvim";
-      flake = false;
-    };
   };
 
   flake =
@@ -84,12 +80,6 @@
             ];
           });
 
-          lisetteTreesitterGrammar = pkgs.tree-sitter.buildGrammar {
-            language = "lisette";
-            version = "0.1.0";
-            src = inputs."plugins-lisette-nvim" + "/editors/tree-sitter-lisette";
-            generate = false;
-          };
         in
         {
           imports = [
@@ -243,7 +233,7 @@
                 data = with pkgs.vimPlugins; [
                   hlargs-nvim
                   nvim-ts-autotag
-                  (nvim-treesitter.withPlugins (_: nvim-treesitter.allGrammars ++ [ lisetteTreesitterGrammar ]))
+                  (nvim-treesitter.withPlugins (_: nvim-treesitter.allGrammars))
                 ];
               };
 

@@ -1,7 +1,5 @@
 (import-macros {: cfg : update-hl-for-fts} :macros)
 
-(vim.filetype.add {:extension {:fnlm :fennel}})
-
 (update-hl-for-fts [:fennel :query]
                    {"@punctuation.bracket" {:link :NonText}
                     "@function.call" {:italic true}

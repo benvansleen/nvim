@@ -28,6 +28,23 @@ do
     do
         local mod_12_auto = require("nfnl.module").autoload("lzextras")
         keymap_30_auto = mod_12_auto.keymap({
+            "blood",
+            enabled = (1 == vim.fn.executable("blood")),
+            ft = { "blood" },
+            lsp = {
+                cmd = { "blood", "lsp" },
+                filetypes = { "blood" },
+                root_markers = { "workspace.blood", "package.blood", ".git" },
+                on_attach = on_attach,
+            },
+        })
+    end
+end
+do
+    local keymap_30_auto
+    do
+        local mod_12_auto = require("nfnl.module").autoload("lzextras")
+        keymap_30_auto = mod_12_auto.keymap({
             "lua_ls",
             enabled = (_G.nixInfo.settings.cats.lua or false),
             ft = { "lua" },

@@ -1,5 +1,4 @@
 -- [nfnl] fnl/plugins/lisp.fnl
-vim.filetype.add({ extension = { fnlm = "fennel" } })
 do
     local theme_42_auto = require("theme")
     do

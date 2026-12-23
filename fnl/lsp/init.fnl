@@ -14,6 +14,13 @@
                 :lsp (fn [plugin]
                        (vim.lsp.config plugin.name (or plugin.lsp {}))
                        (vim.lsp.enable plugin.name))}]
+              [:blood
+               {:enabled (= 1 (vim.fn.executable :blood))
+                :ft [:blood]
+                :lsp {:cmd [:blood :lsp]
+                      :filetypes [:blood]
+                      :root_markers [:workspace.blood :package.blood :.git]
+                      : on_attach}}]
               [:lua_ls
                {:enabled (or (nix-enabled :lua) false)
                 :ft [:lua]

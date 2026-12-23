@@ -2,14 +2,12 @@
 
 (local {: on_attach} (require :lsp.on-attach))
 
-(vim.filetype.add {:extension {:lis :lisette}})
-
 (fn setup-lisette []
   (let [plugin-dir (_G.nixInfo.get_nix_plugin_path :lisette-nvim)
         nvim-dir (.. plugin-dir :/editors/nvim)
         lsp-config (dofile (.. nvim-dir :/lsp/lisette.lua))]
     (vim.opt.rtp:append nvim-dir)
-    (tset lsp-config :on_attach on_attach)
+    (set lsp-config.on_attach on_attach)
     (vim.lsp.config :lisette lsp-config)
     (vim.lsp.enable :lisette)))
 

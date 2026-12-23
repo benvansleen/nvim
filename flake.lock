@@ -96,13 +96,13 @@
       "locked": {
         "lastModified": 1788467110,
         "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
-        "owner": "vic",
+        "owner": "denful",
         "repo": "import-tree",
         "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
         "type": "github"
       },
       "original": {
-        "owner": "vic",
+        "owner": "denful",
         "repo": "import-tree",
         "type": "github"
       }
@@ -120,6 +120,22 @@
         "owner": "nixos",
         "ref": "nixpkgs-unstable",
         "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "plugins-blood-nvim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798036722,
+        "narHash": "sha256-8nMtHucalw7XQdZ8QUlL9VHSM+JuGTZIRIp+A7ESKq0=",
+        "owner": "anomalyco",
+        "repo": "blood",
+        "rev": "8f48c3d2e1ca48aeaafc3ecc6ec4a986cadae571",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "blood",
         "type": "github"
       }
     },
@@ -211,6 +227,7 @@
         "gitignore": "gitignore",
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs",
+        "plugins-blood-nvim": "plugins-blood-nvim",
         "plugins-direnv-nvim": "plugins-direnv-nvim",
         "plugins-foldtext-nvim": "plugins-foldtext-nvim",
         "plugins-hbac-nvim": "plugins-hbac-nvim",
