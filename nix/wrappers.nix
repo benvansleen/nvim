@@ -1,4 +1,9 @@
-{ inputs, self, ... }:
+{
+  inputs,
+  self,
+  moduleWithSystem,
+  ...
+}:
 
 {
   flake-file.inputs = {
@@ -17,10 +22,6 @@
     };
     "plugins-hbac-nvim" = {
       url = "github:axkirillov/hbac.nvim";
-      flake = false;
-    };
-    "plugins-lisette-nvim" = {
-      url = "github:ivov/lisette";
       flake = false;
     };
   };
@@ -61,25 +62,17 @@
         neovim = installModule;
       };
 
-      modules.generic.neovim-wrapper =
+      modules.generic.neovim-wrapper = moduleWithSystem (
+        { self', pkgs, ... }:
         {
           config,
           options,
-          pkgs,
           lib,
           wlib,
           ...
         }:
         let
           plugin = name: config.nvim-lib.mkPlugin name inputs.${"plugins-${name}"};
-
-          patchedRefer = (plugin "refer-nvim").overrideAttrs (old: {
-            patches = (old.patches or [ ]) ++ [
-              ./patches/refer-find-file.patch
-              ./patches/refer-hide-count.patch
-            ];
-          });
-
         in
         {
           imports = [
@@ -233,7 +226,7 @@
                 data = with pkgs.vimPlugins; [
                   hlargs-nvim
                   nvim-ts-autotag
-                  (nvim-treesitter.withPlugins (_: nvim-treesitter.allGrammars))
+                  (nvim-treesitter.withPlugins (_: self'.packages.nvim-treesitter.allGrammars))
                 ];
               };
 
@@ -297,7 +290,7 @@
                 after = [ "always" ];
                 lazy = true;
                 data = with pkgs.vimPlugins; [
-                  patchedRefer
+                  self'.packages.refer-nvim
                   project-nvim
                   telescope-nvim
                   telescope-fzf-native-nvim
@@ -439,6 +432,7 @@
               };
             };
           };
-        };
+        }
+      );
     };
 }
