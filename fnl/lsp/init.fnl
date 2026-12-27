@@ -37,20 +37,13 @@
                {:enabled (or (nix-enabled :fennel) false)
                 :ft [:fennel]
                 :lsp {:filetypes [:fennel] : on_attach}}]
-              [:nixd
-               {:enabled (and (is-nix) (or (nix-enabled :nix) false))
+              [:nib
+               {:enabled (or (nix-enabled :nix) false)
                 :ft [:nix]
                 :lsp {:filetypes [:nix]
-                      :cmd_env {:NIX_PATH "nixpkgs=flake:nixpkgs"}
-                      :settings {:nixd {:nixpkgs {:expr (or (nix-config :settings
-                                                                        :nixdNixpkgsPath)
-                                                            "import <nixpkgs> {}")}}
-                                 :options {:nixos {:expr (nix-config :settings
-                                                                     :nixdNixosPath)}
-                                           :home-manager {:expr (nix-config :settings
-                                                                            :nixdHomeManagerPath)}}
-                                 :formatting {:command [:nixfmt]}
-                                 :diagnostic {:suppress [:sema-escaping-with]}}
+                      :cmd [:nib :lsp]
+                      :root_markers [:flake.nix :.git :.nib :.nib.toml]
+                      ; :settings {:nib {:configuration {}}}
                       : on_attach}}]
               [:basedpyright
                {:enabled false

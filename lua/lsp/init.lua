@@ -80,35 +80,14 @@ do
     local keymap_30_auto
     do
         local mod_12_auto = require("nfnl.module").autoload("lzextras")
-        local and_3_ = _G.nixInfo.isNix
-        if and_3_ then
-            and_3_ = (_G.nixInfo.settings.cats.nix or false)
-        end
         keymap_30_auto = mod_12_auto.keymap({
-            "nixd",
-            enabled = and_3_,
+            "nib",
+            enabled = (_G.nixInfo.settings.cats.nix or false),
             ft = { "nix" },
             lsp = {
                 filetypes = { "nix" },
-                cmd_env = { NIX_PATH = "nixpkgs=flake:nixpkgs" },
-                settings = {
-                    nixd = {
-                        nixpkgs = {
-                            expr = (
-                                require(vim.g.nix_info_plugin_name)(nil, "settings", "nixdNixpkgsPath")
-                                or "import <nixpkgs> {}"
-                            ),
-                        },
-                    },
-                    options = {
-                        nixos = { expr = require(vim.g.nix_info_plugin_name)(nil, "settings", "nixdNixosPath") },
-                        ["home-manager"] = {
-                            expr = require(vim.g.nix_info_plugin_name)(nil, "settings", "nixdHomeManagerPath"),
-                        },
-                    },
-                    formatting = { command = { "nixfmt" } },
-                    diagnostic = { suppress = { "sema-escaping-with" } },
-                },
+                cmd = { "nib", "lsp" },
+                root_markers = { "flake.nix", ".git", ".nib", ".nib.toml" },
                 on_attach = on_attach,
             },
         })

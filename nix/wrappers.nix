@@ -7,6 +7,10 @@
 
 {
   flake-file.inputs = {
+    nib = {
+      url = "github:manic-systems/nib";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     wrappers = {
       url = "github:birdeehub/nix-wrapper-modules";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -63,7 +67,12 @@
       };
 
       modules.generic.neovim-wrapper = moduleWithSystem (
-        { self', pkgs, ... }:
+        {
+          self',
+          pkgs,
+          system,
+          ...
+        }:
         {
           config,
           options,
@@ -84,18 +93,6 @@
               readOnly = true;
               type = lib.types.attrsOf lib.types.bool;
               default = builtins.mapAttrs (_: spec: spec.enable) config.specs;
-            };
-            nixdNixpkgsPath = lib.mkOption {
-              type = with lib.types; nullOr str;
-              default = null;
-            };
-            nixdNixosPath = lib.mkOption {
-              type = with lib.types; nullOr str;
-              default = null;
-            };
-            nixdHomeManagerPath = lib.mkOption {
-              type = with lib.types; nullOr str;
-              default = null;
             };
           };
 
@@ -406,8 +403,9 @@
                 after = [ "always" ];
                 lazy = true;
                 runtimePkgs = with pkgs; [
+                  inputs.nib.packages.${system}.default
                   deadnix
-                  nixd
+                  # nixd
                   statix
                 ];
                 data = [ ];
