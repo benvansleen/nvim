@@ -1,0 +1,178 @@
+{
+  "$declared": {
+    "flake-file": "github:vic/flake-file",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "git-hooks": "github:cachix/git-hooks.nix",
+    "gitignore": "github:hercules-ci/gitignore.nix",
+    "import-tree": "github:denful/import-tree",
+    "nib": "github:manic-systems/nib",
+    "nixpkgs": "github:nixos/nixpkgs/nixpkgs-unstable",
+    "plugins-blood-nvim": "github:anomalyco/tree-sitter-blood",
+    "plugins-direnv-nvim": "github:actionshrimp/direnv.nvim",
+    "plugins-foldtext-nvim": "github:OXY2DEV/foldtext.nvim",
+    "plugins-hbac-nvim": "github:axkirillov/hbac.nvim",
+    "plugins-lisette-nvim": "github:ivov/lisette",
+    "plugins-refer-nvim": "github:juniorsundar/refer.nvim",
+    "treefmt-nix": "github:numtide/treefmt-nix",
+    "wrappers": "github:birdeehub/nix-wrapper-modules"
+  },
+  "flake-file": {
+    "type": "github",
+    "owner": "vic",
+    "repo": "flake-file",
+    "rev": "721f20a7d099061fefeef0b98bea7f19ccaf4939",
+    "narHash": "sha256-BnMC9xDZQuer9oeQpr+IAUvoKKrWXgmoeYRypTyLb4A=",
+    "lastModified": 1798395273,
+    "public": true
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493,
+    "public": true
+  },
+  "git-hooks": {
+    "type": "github",
+    "owner": "cachix",
+    "repo": "git-hooks.nix",
+    "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
+    "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
+    "lastModified": 1796777749,
+    "public": true
+  },
+  "gitignore": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "gitignore.nix",
+    "rev": "cb5e3fdca1de58ccbc3ef53de65bd372b48f567c",
+    "narHash": "sha256-XmjITeZNMTQXGhhww6ed/Wacy2KzD6svioyCX7pkUu4=",
+    "lastModified": 1762808025,
+    "public": true
+  },
+  "import-tree": {
+    "type": "github",
+    "owner": "denful",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "lastModified": 1788467110,
+    "public": true
+  },
+  "nib": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "nib",
+    "rev": "4928e6da76734ff78c43e8453b9b7a445fee8497",
+    "narHash": "sha256-JvJqSmTDMlxSKsSak10HjtyC0DzS07cJt0B9XVZiwig=",
+    "lastModified": 1798401802,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+    "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
+    "lastModified": 1798263493,
+    "public": true
+  },
+  "plugins-blood-nvim": {
+    "type": "github",
+    "owner": "anomalyco",
+    "repo": "tree-sitter-blood",
+    "rev": "53868306130cb4039580b2d12bf9d57684f93ab8",
+    "narHash": "sha256-5QUow1++wPsIuoDDuCIO/WQfLENPzgGqlgAFRE8BxIc=",
+    "lastModified": 1797937257,
+    "archive": {
+      "hash": "sha256-a4fxD7FJE/+nzg7cNbd0RL9mWo8mNbEam0+R4YL1H6o=",
+      "outHash": "sha256-1XS6L0dohUCiomjq796+9bjxcWYAWtaxER9ei8VTjis="
+    },
+    "public": true
+  },
+  "plugins-direnv-nvim": {
+    "type": "github",
+    "owner": "actionshrimp",
+    "repo": "direnv.nvim",
+    "rev": "0d2edd378dbdf2c653869772d761ad914219ba9d",
+    "narHash": "sha256-p2im4nUV0n9HQsjCA9oGJvTADfKGlCEr/RYWGlUszuU=",
+    "lastModified": 1759863545,
+    "archive": {
+      "hash": "sha256-ijih2/A4cVRybO2RBWKwQNaNRQH4Mk1LnWV0P5Owbeo=",
+      "outHash": "sha256-RbB+tJG4jo3JDQAIWVaTcT1Du9wQ9IKtIkvpjYc9xzs="
+    },
+    "public": true
+  },
+  "plugins-foldtext-nvim": {
+    "type": "github",
+    "owner": "OXY2DEV",
+    "repo": "foldtext.nvim",
+    "rev": "bfe4c68c7b318139e9b11124b7324e95cfd9f283",
+    "narHash": "sha256-zAMgkEm7P+qyOmt84ZcUj+uppySIl6l+1EXaEug2zhI=",
+    "lastModified": 1788511985,
+    "archive": {
+      "hash": "sha256-d7SoKtegVpd0xq1QteMyW5QbkJTSNQETBRxIAqPMb9k=",
+      "outHash": "sha256-417b05kP/AB4kfvDfPs2op/8JV/re7dhKH0t2mKKXYw="
+    },
+    "public": true
+  },
+  "plugins-hbac-nvim": {
+    "type": "github",
+    "owner": "axkirillov",
+    "repo": "hbac.nvim",
+    "rev": "600896c302fb9232559b93200ed2caab8bd8e28e",
+    "narHash": "sha256-8hqEtfrGK0Od04JgzRegPnGCyQMgpnR0b6xQ3pa4vs0=",
+    "lastModified": 1777904174,
+    "archive": {
+      "hash": "sha256-MtOrVjaArxt+V8EGHIFINybeuLXFhU1tnynRaF3tRaU=",
+      "outHash": "sha256-+z7cJr0G6u0O0cun/NzilMJyqx79NsbtVYgcnaVNvbU="
+    },
+    "public": true
+  },
+  "plugins-lisette-nvim": {
+    "type": "github",
+    "owner": "ivov",
+    "repo": "lisette",
+    "rev": "f989c25b35dace519604ffc58fea35d31aa67b10",
+    "narHash": "sha256-pYtQmlU176vvu47mnwJkwUdQos3EsiJNSFBW2pfwVEo=",
+    "lastModified": 1797083117,
+    "archive": {
+      "hash": "sha256-fN8Ev2y/1UwmED5yw4+879cdWSUfHCVVXh4/rII4EmA=",
+      "outHash": "sha256-Lk+mwbNbxj938BXBWVG30HlnmeMW91Ur8/W7wM5G/5Y="
+    },
+    "public": true
+  },
+  "plugins-refer-nvim": {
+    "type": "github",
+    "owner": "juniorsundar",
+    "repo": "refer.nvim",
+    "rev": "9e04b6970c283d8eab282db40c90d30a4076a2ef",
+    "narHash": "sha256-TnDvso35z2p9evcw2L4hJb59zoWKKfM25YYa4k4yC1M=",
+    "lastModified": 1797970079,
+    "archive": {
+      "hash": "sha256-HeXuIWxgBccihOzcKQS2XUS87pcAUpwcHl8G8JrwCqE=",
+      "outHash": "sha256-RSFtAIfTcDyFOnRafoFmwslQycJ55RQKqol4Fx3r2zk="
+    },
+    "public": true
+  },
+  "treefmt-nix": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "treefmt-nix",
+    "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
+    "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
+    "lastModified": 1796678579,
+    "public": true
+  },
+  "wrappers": {
+    "type": "github",
+    "owner": "birdeehub",
+    "repo": "nix-wrapper-modules",
+    "rev": "7689a824420d36f24e1c1c444951486f3cbd14ef",
+    "narHash": "sha256-bdUSluiFW641w+kz+KPA7kbCQJuRvoRh4zcdx2WLr+4=",
+    "lastModified": 1798166264,
+    "public": true
+  }
+}

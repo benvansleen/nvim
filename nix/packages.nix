@@ -3,7 +3,7 @@
 {
   flake-file.inputs = {
     "plugins-blood-nvim" = {
-      url = "github:anomalyco/blood";
+      url = "gh:anomalyco/tree-sitter-blood";
       flake = false;
     };
     "plugins-lisette-nvim" = {
@@ -62,7 +62,7 @@
         tree-sitter-blood = pkgs.tree-sitter.buildGrammar {
           language = "blood";
           version = "0.1.0";
-          src = "${inputs."plugins-blood-nvim"}/editors/tree-sitter";
+          src = inputs."plugins-blood-nvim";
           generate = true;
         };
         tree-sitter-lisette = pkgs.tree-sitter.buildGrammar {

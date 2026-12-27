@@ -7,25 +7,19 @@
 
 {
   flake-file.inputs = {
-    nib = {
-      url = "github:manic-systems/nib";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    wrappers = {
-      url = "github:birdeehub/nix-wrapper-modules";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    nib.url = "gh:manic-systems/nib";
+    wrappers.url = "gh:birdeehub/nix-wrapper-modules";
 
     "plugins-direnv-nvim" = {
-      url = "github:actionshrimp/direnv.nvim";
+      url = "gh:actionshrimp/direnv.nvim";
       flake = false;
     };
     "plugins-foldtext-nvim" = {
-      url = "github:OXY2DEV/foldtext.nvim";
+      url = "gh:OXY2DEV/foldtext.nvim";
       flake = false;
     };
     "plugins-hbac-nvim" = {
-      url = "github:axkirillov/hbac.nvim";
+      url = "gh:axkirillov/hbac.nvim";
       flake = false;
     };
   };
