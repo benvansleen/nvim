@@ -45,7 +45,9 @@
                {:for_cat :git
                 :event :DeferredUIEnter
                 :after #(setup :gitsigns
-                               {:signs {:add {:text "│"}
+                               {:diff_opts {:internal true
+                                            :indent_heuristic true}
+                                :signs {:add {:text "│"}
                                         :change {:text "│"}
                                         :delete {:text "_"}
                                         :topdelete {:text "‾"}

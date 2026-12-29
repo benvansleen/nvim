@@ -72,6 +72,7 @@ do
             return not vim.b[_2410].big_file
         end
         return p_13_auto.setup({
+            diff_opts = { internal = true, indent_heuristic = true },
             signs = {
                 add = { text = "\226\148\130" },
                 change = { text = "\226\148\130" },
